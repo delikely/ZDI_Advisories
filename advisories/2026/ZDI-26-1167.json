@@ -1,0 +1,15 @@
+{
+    "date": "December 1st, 2026",
+    "title": "Apache Pinot ingestFromURI Exposed Dangerous Method Information Disclosure Vulnerability",
+    "ID_1": "ZDI-26-1167",
+    "ID_2": "ZDI-CAN-28625",
+    "cveId": "CVE-2026-134858",
+    "baseScore": "6.5",
+    "vectorString": "AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:N/A:N",
+    "vendors": "Apache",
+    "products": "Pinot",
+    "description": "This vulnerability allows remote attackers to disclose sensitive information on affected installations of Apache Pinot. Authentication is required to exploit this vulnerability.\nThe specific flaw exists within the copyToLocalFile method. The issue results from an exposed dangerous method. An attacker can leverage this vulnerability to disclose information in the context of the service account.",
+    "addtionnal_details": "Apache has issued an update to correct this vulnerability. More details can be found at:\nhttps://lists.apache.org/thread/wy2qgxxvzgb90c1z1c0704zf2py72zdz",
+    "timeline": "2026-05-28 - Vulnerability reported to vendor\n2026-12-01 - Coordinated public release of advisory\n2026-12-01  - Advisory Updated",
+    "credit": "pl4tyz"
+}
