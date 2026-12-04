@@ -1,0 +1,15 @@
+{
+    "date": "December 3rd, 2026",
+    "title": "LibreOffice Configuration2 Insufficient UI Warning Remote Code Execution Vulnerability",
+    "ID_1": "ZDI-26-1177",
+    "ID_2": "ZDI-CAN-31152",
+    "cveId": "CVE-2026-101352",
+    "baseScore": "7.8",
+    "vectorString": "AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+    "vendors": "LibreOffice",
+    "products": "LibreOffice",
+    "description": "This vulnerability allows remote attackers to execute arbitrary code on affected installations of LibreOffice. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file.\nThe specific flaw exists within the handling of per-document user interface customizations. The user interface fails to warn the user of unsafe actions. An attacker can leverage this vulnerability to execute code in the context of the current user.",
+    "addtionnal_details": "LibreOffice has issued an update to correct this vulnerability. More details can be found at:\nhttps://www.libreoffice.org/security/#cve-2026-101352",
+    "timeline": "2026-06-26 - Vulnerability reported to vendor\n2026-12-03 - Coordinated public release of advisory\n2026-12-03  - Advisory Updated",
+    "credit": "truff"
+}

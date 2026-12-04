@@ -1,0 +1,15 @@
+{
+    "date": "December 3rd, 2026",
+    "title": "FreeBSD Kernel AF_UNIX Use-After-Free Local Privilege Escalation Vulnerability",
+    "ID_1": "ZDI-26-1181",
+    "ID_2": "ZDI-CAN-35324",
+    "cveId": "CVE-2026-127759",
+    "baseScore": "8.8",
+    "vectorString": "AV:L/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H",
+    "vendors": "FreeBSD",
+    "products": "Kernel",
+    "description": "This vulnerability allows local attackers to escalate privileges on affected installations of FreeBSD Kernel. An attacker must first obtain the ability to execute low-privileged code on the target system in order to exploit this vulnerability.\nThe specific flaw exists within the handling of MSG_PEEK requests on AF_UNIX datagram sockets. The issue results from the lack of validating the existence of an object prior to performing operations on the object. An attacker can leverage this vulnerability to escalate privileges and execute arbitrary code in the context of the kernel.",
+    "addtionnal_details": "FreeBSD has issued an update to correct this vulnerability. More details can be found at:\nhttps://www.freebsd.org/security/advisories/FreeBSD-SA-26:100.unix.asc",
+    "timeline": "2026-11-27 - Vulnerability reported to vendor\n2026-12-03 - Coordinated public release of advisory\n2026-12-03  - Advisory Updated",
+    "credit": "tsune of GMO Cybersecurity by IERAE, inc."
+}

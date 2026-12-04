@@ -1,0 +1,15 @@
+{
+    "date": "December 3rd, 2026",
+    "title": "AOMEI Cyber Backup Hardcoded Cryptographic Key Privilege Escalation Vulnerability",
+    "ID_1": "ZDI-26-1168",
+    "ID_2": "ZDI-CAN-27906",
+    "cveId": "CVE-2026-131823",
+    "baseScore": "8.8",
+    "vectorString": "AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+    "vendors": "AOMEI",
+    "products": "Cyber Backup",
+    "description": "This vulnerability allows remote attackers to escalate privileges on affected installations of AOMEI Cyber Backup. Authentication is required to exploit this vulnerability.\nThe specific flaw exists within the handling of JWT tokens. The issue results from the use of a hardcoded cryptographic key. An attacker can leverage this vulnerability to escalate privileges to an administrator account.",
+    "addtionnal_details": "AOMEI has issued an update to correct this vulnerability. More details can be found at:\nhttps://www.aomeitech.com/company/security/bulletin-acb-1126.html",
+    "timeline": "2026-02-25 - Vulnerability reported to vendor\n2026-12-03 - Coordinated public release of advisory\n2026-12-03  - Advisory Updated",
+    "credit": "Anonymous"
+}

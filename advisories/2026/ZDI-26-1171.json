@@ -1,0 +1,15 @@
+{
+    "date": "December 3rd, 2026",
+    "title": "AOMEI Cyber Backup username SQL Injection Authentication Bypass Vulnerability",
+    "ID_1": "ZDI-26-1171",
+    "ID_2": "ZDI-CAN-28930",
+    "cveId": "CVE-2026-131826",
+    "baseScore": "8.6",
+    "vectorString": "AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:L/A:L",
+    "vendors": "AOMEI",
+    "products": "Cyber Backup",
+    "description": "This vulnerability allows remote attackers to bypass authentication on affected installations of AOMEI Cyber Backup. Authentication is not required to exploit this vulnerability.\nThe specific flaw exists within the handling of the username parameter provided to the login endpoint. The issue results from the lack of proper validation of a user-supplied string before using it to construct SQL queries. An attacker can leverage this vulnerability to bypass authentication on the system.",
+    "addtionnal_details": "AOMEI has issued an update to correct this vulnerability. More details can be found at:\nhttps://www.aomeitech.com/company/security/bulletin-acb-1126.html",
+    "timeline": "2026-09-03 - Vulnerability reported to vendor\n2026-12-03 - Coordinated public release of advisory\n2026-12-03  - Advisory Updated",
+    "credit": "Anonymous"
+}
