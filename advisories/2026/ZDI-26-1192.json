@@ -1,0 +1,15 @@
+{
+    "date": "December 7th, 2026",
+    "title": "(Pwn2Own) Music Assistant Authentication Bypass Vulnerability",
+    "ID_1": "ZDI-26-1192",
+    "ID_2": "ZDI-CAN-35764",
+    "cveId": "",
+    "baseScore": "8.8",
+    "vectorString": "AV:A/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+    "vendors": "Music Assistant",
+    "products": "Music Assistant",
+    "description": "This vulnerability allows network-adjacent attackers to bypass authentication on affected installations of Music Assistant. Authentication is not required to exploit this vulnerability.\nThe specific flaw exists within the setup endpoint. The issue results from the lack of authentication prior to allowing access to functionality. An attacker can leverage this vulnerability to bypass authentication on the system.",
+    "addtionnal_details": "Music Assistant has issued an update to correct this vulnerability. More details can be found at:\nhttps://github.com/music-assistant/server/security/advisories/GHSA-xm5w-6jpx-52c9",
+    "timeline": "2026-11-02 - Vulnerability reported to vendor\n2026-12-07 - Coordinated public release of advisory\n2026-12-07  - Advisory Updated",
+    "credit": "McCaulay (@_McCaulay)"
+}

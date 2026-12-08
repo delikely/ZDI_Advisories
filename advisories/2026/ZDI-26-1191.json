@@ -1,0 +1,15 @@
+{
+    "date": "December 7th, 2026",
+    "title": "Netdata Agent go.d.plugin Inclusion of Functionality from Untrusted Control Sphere Local Privilege Escalation Vulnerability",
+    "ID_1": "ZDI-26-1191",
+    "ID_2": "ZDI-CAN-32160",
+    "cveId": "",
+    "baseScore": "7.8",
+    "vectorString": "AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+    "vendors": "Netdata",
+    "products": "Agent",
+    "description": "This vulnerability allows local attackers to escalate privileges on affected installations of Netdata Agent. An attacker must first obtain the ability to execute low-privileged code on the target system in order to exploit this vulnerability.\nThe specific flaw exists within the go.d.plugin executable. The issue results from the inclusion of a resource from an untrusted control sphere. An attacker can leverage this vulnerability to escalate privileges and execute arbitrary code in the context of root.",
+    "addtionnal_details": "https://github.com/netdata/netdata/pull/23879, https://github.com/netdata/netdata/pull/24496",
+    "timeline": "2026-07-28 - Vulnerability reported to vendor\n2026-12-07 - Coordinated public release of advisory\n2026-12-07  - Advisory Updated",
+    "credit": "Kağan Çapar"
+}

@@ -1,0 +1,15 @@
+{
+    "date": "December 7th, 2026",
+    "title": "(Pwn2Own) Music Assistant imageproxy Server-Side Request Forgery Information Disclosure Vulnerability",
+    "ID_1": "ZDI-26-1188",
+    "ID_2": "ZDI-CAN-35985",
+    "cveId": "",
+    "baseScore": "6.8",
+    "vectorString": "AV:A/AC:L/PR:L/UI:N/S:C/C:H/I:N/A:N",
+    "vendors": "Music Assistant",
+    "products": "Music Assistant",
+    "description": "This vulnerability allows network-adjacent attackers to disclose sensitive information on affected installations of Music Assistant. Authentication is required to exploit this vulnerability.\nThe specific flaw exists within the imageproxy endpoint. The issue results from the lack of proper validation of a URI prior to accessing resources. An attacker can leverage this vulnerability to disclose information in the context of the service account.",
+    "addtionnal_details": "Music Assistant has issued an update to correct this vulnerability. More details can be found at:\nhttps://github.com/music-assistant/server/security/advisories/GHSA-432c-75rr-fh5q",
+    "timeline": "2026-11-02 - Vulnerability reported to vendor\n2026-12-07 - Coordinated public release of advisory\n2026-12-07  - Advisory Updated",
+    "credit": "Yves Bieri (@yves_bieri) of Xint (@xint_official)"
+}

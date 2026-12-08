@@ -1,0 +1,15 @@
+{
+    "date": "December 7th, 2026",
+    "title": "Linux Kernel vmwgfx Dirty Tracking Out-Of-Bounds Write Local Privilege Escalation Vulnerability",
+    "ID_1": "ZDI-26-1184",
+    "ID_2": "ZDI-CAN-34068",
+    "cveId": "",
+    "baseScore": "8.8",
+    "vectorString": "AV:L/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H",
+    "vendors": "Linux",
+    "products": "Kernel",
+    "description": "This vulnerability allows local attackers to escalate privileges on affected installations of Linux Kernel. An attacker must first obtain the ability to execute low-privileged code on the target system in order to exploit this vulnerability.\nThe specific flaw exists within the vmwgfx driver. The issue results from the lack of proper validation of user-supplied data, which can result in a write past the end of an allocated buffer. An attacker can leverage this vulnerability to escalate privileges and execute arbitrary code in the context of the kernel.",
+    "addtionnal_details": "Linux has issued an update to correct this vulnerability. More details can be found at:\nhttps://github.com/torvalds/linux/commit/c1e6267b9dd3e04f9dc29e500414cc4fc237dec1",
+    "timeline": "2026-10-21 - Vulnerability reported to vendor\n2026-12-07 - Coordinated public release of advisory\n2026-12-07  - Advisory Updated",
+    "credit": "Leonardo Mazzorana, z0v3r1n"
+}

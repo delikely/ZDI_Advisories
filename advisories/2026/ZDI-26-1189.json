@@ -1,0 +1,15 @@
+{
+    "date": "December 7th, 2026",
+    "title": "(Pwn2Own) Music Assistant AirPlay CRLF Injection Information Disclosure Vulnerability",
+    "ID_1": "ZDI-26-1189",
+    "ID_2": "ZDI-CAN-36067",
+    "cveId": "",
+    "baseScore": "5.3",
+    "vectorString": "AV:A/AC:H/PR:N/UI:N/S:U/C:H/I:N/A:N",
+    "vendors": "Music Assistant",
+    "products": "Music Assistant",
+    "description": "This vulnerability allows network-adjacent attackers to disclose sensitive information on affected installations of Music Assistant. Authentication is not required to exploit this vulnerability.\nThe specific flaw exists within the AirPlay module. The issue results from the lack of proper validation of a user-supplied string prior to processing it with the AirPlay module. An attacker can leverage this in conjunction with other vulnerabilities to disclose stored credentials, leading to further compromise.",
+    "addtionnal_details": "Music Assistant has issued an update to correct this vulnerability. More details can be found at:\nhttps://github.com/music-assistant/server/security/advisories/GHSA-5c2c-c9xm-p964",
+    "timeline": "2026-11-02 - Vulnerability reported to vendor\n2026-12-07 - Coordinated public release of advisory\n2026-12-07  - Advisory Updated",
+    "credit": "Kyeongmin Kim (@hareh4ru) of KAIST Hacking Lab"
+}

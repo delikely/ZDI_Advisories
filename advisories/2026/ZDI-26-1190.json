@@ -1,0 +1,15 @@
+{
+    "date": "December 7th, 2026",
+    "title": "(Pwn2Own) Music Assistant Plex Provider FFconcat CRLF Injection Information Disclosure Vulnerability",
+    "ID_1": "ZDI-26-1190",
+    "ID_2": "ZDI-CAN-36080",
+    "cveId": "",
+    "baseScore": "6.3",
+    "vectorString": "AV:A/AC:L/PR:L/UI:N/S:U/C:H/I:L/A:N",
+    "vendors": "Music Assistant",
+    "products": "Music Assistant",
+    "description": "This vulnerability allows network-adjacent attackers to disclose sensitive information on affected installations of Music Assistant. Authentication is required to exploit this vulnerability.\nThe specific flaw exists within the handling of responses from Plex servers. The issue results from the lack of proper neutralization of CRLF sequences in a user-supplied string. An attacker can leverage this vulnerability to disclose stored credentials, leading to further compromise.",
+    "addtionnal_details": "Music Assistant has issued an update to correct this vulnerability. More details can be found at:\nhttps://github.com/music-assistant/server/security/advisories/GHSA-h922-v42f-qq72",
+    "timeline": "2026-11-02 - Vulnerability reported to vendor\n2026-12-07 - Coordinated public release of advisory\n2026-12-07  - Advisory Updated",
+    "credit": "McCaulay (@_McCaulay)"
+}

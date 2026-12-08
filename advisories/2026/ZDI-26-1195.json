@@ -1,0 +1,15 @@
+{
+    "date": "December 7th, 2026",
+    "title": "LangGenius Dify Sandbox Service Hard-Coded Credentials Remote Code Execution Vulnerability",
+    "ID_1": "ZDI-26-1195",
+    "ID_2": "ZDI-CAN-33061",
+    "cveId": "CVE-2026-123135",
+    "baseScore": "5.9",
+    "vectorString": "AV:L/AC:L/PR:N/UI:N/S:U/C:L/I:L/A:L",
+    "vendors": "LangGenius",
+    "products": "Dify",
+    "description": "This vulnerability allows remote attackers to execute arbitrary code on affected installations of LangGenius Dify. Authentication is not required to exploit this vulnerability.\nThe specific flaw exists within the configuration of the sandbox service. The issue results from the use of hard-coded credentials. An attacker can leverage this in conjunction with other vulnerabilities to execute code in the context of the service account.",
+    "addtionnal_details": "LangGenius has issued an update to correct this vulnerability. More details can be found at:\nhttps://nvd.nist.gov/vuln/detail/cve-2026-123135",
+    "timeline": "2026-08-07 - Vulnerability reported to vendor\n2026-12-07 - Coordinated public release of advisory\n2026-12-07  - Advisory Updated",
+    "credit": "Taha Siddiqi (@_atomiz_) of TrendAI Research"
+}

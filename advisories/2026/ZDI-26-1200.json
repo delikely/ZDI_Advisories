@@ -1,0 +1,15 @@
+{
+    "date": "December 7th, 2026",
+    "title": "InfiniFlow RAGFlow Sandbox Executor Manager Missing Authentication Remote Code Execution Vulnerability",
+    "ID_1": "ZDI-26-1200",
+    "ID_2": "ZDI-CAN-32109",
+    "cveId": "",
+    "baseScore": "7.3",
+    "vectorString": "AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:L/A:L",
+    "vendors": "RAGFlow",
+    "products": "RAGFlow",
+    "description": "This vulnerability allows remote attackers to execute arbitrary code on affected installations of InfiniFlow RAGFlow. Authentication is not required to exploit this vulnerability.\nThe specific flaw exists within the sandbox executor manager service. The issue results from the lack of authentication prior to allowing access to functionality. An attacker can leverage this vulnerability to execute code in the context of the service account.",
+    "addtionnal_details": "RAGFlow has issued an update to correct this vulnerability. More details can be found at:\nhttps://github.com/infiniflow/ragflow/pull/18703",
+    "timeline": "2026-06-26 - Vulnerability reported to vendor\n2026-12-07 - Coordinated public release of advisory\n2026-12-07  - Advisory Updated",
+    "credit": "Taha Siddiqi (@_atomiz_) of TrendAI Research"
+}

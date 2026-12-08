@@ -1,0 +1,15 @@
+{
+    "date": "December 7th, 2026",
+    "title": "NVIDIA NVTabular Workflow Unsafe Reflection Remote Code Execution Vulnerability",
+    "ID_1": "ZDI-26-1198",
+    "ID_2": "ZDI-CAN-30286",
+    "cveId": "CVE-2026-100961",
+    "baseScore": "7.8",
+    "vectorString": "AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+    "vendors": "NVIDIA",
+    "products": "NVTabular",
+    "description": "This vulnerability allows remote attackers to execute arbitrary code on affected installations of NVIDIA NVTabular. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file.\nThe specific flaw exists within the handling of workflows. The issue results from the use of external input for selecting a module to execute. An attacker can leverage this vulnerability to execute code in the context of the current process.",
+    "addtionnal_details": "NVIDIA has issued an update to correct this vulnerability. More details can be found at:\nhttps://github.com/NVIDIA/product-security/blob/main/2026/5932/5932.md",
+    "timeline": "2026-05-22 - Vulnerability reported to vendor\n2026-12-07 - Coordinated public release of advisory\n2026-12-07  - Advisory Updated",
+    "credit": "Javohir Abduxalilov (JavaSec.uz)"
+}
