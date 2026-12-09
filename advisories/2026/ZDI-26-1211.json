@@ -1,0 +1,15 @@
+{
+    "date": "December 8th, 2026",
+    "title": "(0Day) Microsoft Qlib Expression Parser Code Injection Remote Code Execution Vulnerability",
+    "ID_1": "ZDI-26-1211",
+    "ID_2": "ZDI-CAN-32139",
+    "cveId": "",
+    "baseScore": "7.8",
+    "vectorString": "AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+    "vendors": "Microsoft",
+    "products": "Qlib",
+    "description": "This vulnerability allows remote attackers to execute arbitrary code on affected installations of Microsoft Qlib. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file.\nThe specific flaw exists within the handling of data expressions. The issue results from the lack of proper validation of a user-supplied string before using it to execute Python code. An attacker can leverage this vulnerability to execute code in the context of the current process.",
+    "addtionnal_details": "07/17/26 – ZDI reported the vulnerability to the vendor07/17/26 – the vendor communicated that the reported issue was not a security vulnerability10/29/26 – ZDI disagreed with the vendor’s assessment and provided more evidence11/20/26 – ZDI notified the vendor of the intention to publish the case as a 0-day advisory\n-- Mitigation: Given the nature of the vulnerability, the only salient mitigation strategy is to restrict interaction with the product",
+    "timeline": "2026-07-17 - Vulnerability reported to vendor\n2026-12-08 - Coordinated public release of advisory\n2026-12-08  - Advisory Updated",
+    "credit": "YJK(@YJK0805) of ZUSO ART"
+}
