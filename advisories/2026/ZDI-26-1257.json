@@ -1,0 +1,15 @@
+{
+    "date": "December 10th, 2026",
+    "title": "(Pwn2Own) Philips Hue Bridge Pro Firmware Upload Reliance on Untrusted Inputs Authentication Bypass Vulnerability",
+    "ID_1": "ZDI-26-1257",
+    "ID_2": "ZDI-CAN-35768",
+    "cveId": "CVE-2026-149725",
+    "baseScore": "4.3",
+    "vectorString": "AV:A/AC:L/PR:N/UI:N/S:U/C:N/I:L/A:N",
+    "vendors": "Philips",
+    "products": "Hue Bridge Pro",
+    "description": "This vulnerability allows network-adjacent attackers to bypass authentication on affected installations of Philips Hue Bridge Pro. Authentication is not required to exploit this vulnerability.\nThe specific flaw exists within the handling of firmware uploads. The issue results from using an attacker controlled value for a security decision. An attacker can leverage this in conjunction with other vulnerabilities to bypass authentication on the system.",
+    "addtionnal_details": "Fixed in version 6.6.2071632000https://www.philips-hue.com/en-us/support/release-notes/bridge-pro",
+    "timeline": "2026-11-06 - Vulnerability reported to vendor\n2026-12-10 - Coordinated public release of advisory\n2026-12-10  - Advisory Updated",
+    "credit": "Vũ Chí Thành (@vcth4nh) and Huỳnh Đức Tin (@ductinm) of VinSOC"
+}

@@ -1,0 +1,15 @@
+{
+    "date": "December 10th, 2026",
+    "title": "(Pwn2Own) Philips Hue Bridge Pro Improper Handling of Exceptional Conditions Denial-of-Service Vulnerability",
+    "ID_1": "ZDI-26-1264",
+    "ID_2": "ZDI-CAN-35898",
+    "cveId": "CVE-2026-149733",
+    "baseScore": "3.5",
+    "vectorString": "AV:A/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:L",
+    "vendors": "Philips",
+    "products": "Hue Bridge Pro",
+    "description": "This vulnerability allows network-adjacent attackers to create a denial-of-service condition on affected installations of Philips Hue Bridge Pro. Although authentication is required to exploit this vulnerability, the existing authentication mechanism can be bypassed.\nThe specific flaw exists within the handling of firmware uploads. The issue results from the lack of proper handling of error conditions. An attacker can leverage this in conjunction with other vulnerabilities to create a denial-of-service condition on the system.",
+    "addtionnal_details": "Fixed in version 6.6.2071632000https://www.philips-hue.com/en-us/support/release-notes/bridge-pro",
+    "timeline": "2026-11-06 - Vulnerability reported to vendor\n2026-12-10 - Coordinated public release of advisory\n2026-12-10  - Advisory Updated",
+    "credit": "ByungYoung Yi (@yibarrack), and KeunHo Kim (@gn0sis__) of Out of Bounds (@oobs_io)"
+}

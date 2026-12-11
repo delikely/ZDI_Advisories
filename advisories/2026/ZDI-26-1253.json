@@ -1,0 +1,15 @@
+{
+    "date": "December 10th, 2026",
+    "title": "(Pwn2Own) Philips Hue Bridge HomeKit Accessory Protocol Out-of-Bounds Read Information Disclosure Vulnerability",
+    "ID_1": "ZDI-26-1253",
+    "ID_2": "ZDI-CAN-28433",
+    "cveId": "CVE-2026-149720",
+    "baseScore": "4.3",
+    "vectorString": "AV:A/AC:L/PR:N/UI:N/S:U/C:L/I:N/A:N",
+    "vendors": "Philips",
+    "products": "Hue Bridge",
+    "description": "This vulnerability allows network-adjacent attackers to disclose sensitive information on affected installations of Philips Hue Bridge. Authentication is not required to exploit this vulnerability.\nThe specific flaw exists within the HomeKit Accessory Protocol service, which listens on TCP port 8080 by default. When parsing HTTP requests, the process does not properly validate user-supplied data, which can result in a read past the end of an allocated buffer. An attacker can leverage this in conjunction with other vulnerabilities to execute arbitrary code in the context of the device.",
+    "addtionnal_details": "Fixed in version 6.6.1978753000https://www.philips-hue.com/en-us/support/release-notes/bridge",
+    "timeline": "2026-07-28 - Vulnerability reported to vendor\n2026-12-10 - Coordinated public release of advisory\n2026-12-10  - Advisory Updated",
+    "credit": "Sang Nguyen Thien (@gnas0x0018) and mistsu of Team ANHTUD"
+}

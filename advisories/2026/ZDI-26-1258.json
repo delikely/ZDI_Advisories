@@ -1,0 +1,15 @@
+{
+    "date": "December 10th, 2026",
+    "title": "(Pwn2Own) Philips Hue Bridge Pro updated Race Condition Authentication Bypass Vulnerability",
+    "ID_1": "ZDI-26-1258",
+    "ID_2": "ZDI-CAN-35769",
+    "cveId": "CVE-2026-149726",
+    "baseScore": "7.5",
+    "vectorString": "AV:A/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H",
+    "vendors": "Philips",
+    "products": "Hue Bridge Pro",
+    "description": "This vulnerability allows network-adjacent attackers to bypass authentication on affected installations of Philips Hue Bridge Pro. Authentication is not required to exploit this vulnerability.\nThe specific flaw exists within the handling of firmware uploads. The issue results from the lack of proper locking when performing operations on an object. An attacker can leverage this in conjunction with other vulnerabilities to execute arbitrary code in the context of root.",
+    "addtionnal_details": "Fixed in version 6.6.2071632000https://www.philips-hue.com/en-us/support/release-notes/bridge-pro",
+    "timeline": "2026-11-06 - Vulnerability reported to vendor\n2026-12-10 - Coordinated public release of advisory\n2026-12-10  - Advisory Updated",
+    "credit": "Joohyun Park (@cdor1) of Xint (@xint_official)"
+}

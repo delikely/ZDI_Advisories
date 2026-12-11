@@ -1,0 +1,15 @@
+{
+    "date": "December 10th, 2026",
+    "title": "(Pwn2Own) Philips Hue Bridge HomeKit Authentication Bypass Vulnerability",
+    "ID_1": "ZDI-26-1254",
+    "ID_2": "ZDI-CAN-28472",
+    "cveId": "CVE-2026-149721",
+    "baseScore": "8.1",
+    "vectorString": "AV:A/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N",
+    "vendors": "Philips",
+    "products": "Hue Bridge",
+    "description": "This vulnerability allows network-adjacent attackers to bypass authentication on affected installations of Philips Hue Bridge. Authentication is not required to exploit this vulnerability.\nThe specific flaw exists within the HomeKit Authentication service, which listens on TCP port 8080 by default. When handling pairing requests, the service does not properly enforce the expected order of authentication messages. An attacker can leverage this vulnerability to bypass authentication on the system.",
+    "addtionnal_details": "Fixed in version 6.6.1978753000https://www.philips-hue.com/en-us/support/release-notes/bridge",
+    "timeline": "2026-07-28 - Vulnerability reported to vendor\n2026-12-10 - Coordinated public release of advisory\n2026-12-10  - Advisory Updated",
+    "credit": "Yannik Marchand"
+}

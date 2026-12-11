@@ -1,0 +1,15 @@
+{
+    "date": "December 10th, 2026",
+    "title": "(Pwn2Own) Philips Hue Bridge Pro Zigbee Firmware Fetcher Link Following Local Privilege Escalation Vulnerability",
+    "ID_1": "ZDI-26-1263",
+    "ID_2": "ZDI-CAN-35878",
+    "cveId": "CVE-2026-149731",
+    "baseScore": "7.8",
+    "vectorString": "AV:L/AC:H/PR:L/UI:N/S:C/C:H/I:H/A:H",
+    "vendors": "Philips",
+    "products": "Hue Bridge Pro",
+    "description": "This vulnerability allows local attackers to escalate privileges on affected installations of Philips Hue Bridge Pro. An attacker must first obtain the ability to execute low-privileged code within a container on the target system in order to exploit this vulnerability.\nThe specific flaw exists within the Zigbee Firmware Fetcher. By creating a symbolic link, an attacker can abuse the service to overwrite arbitrary files. An attacker can leverage this in conjunction with other vulnerabilities to escalate privileges and execute arbitrary code in the context of root on the device.",
+    "addtionnal_details": "Fixed in version 6.7.2071656000https://www.philips-hue.com/en-us/support/release-notes/bridge-pro",
+    "timeline": "2026-11-06 - Vulnerability reported to vendor\n2026-12-10 - Coordinated public release of advisory\n2026-12-10  - Advisory Updated",
+    "credit": "Vũ Chí Thành (@vcth4nh) and Huỳnh Đức Tin (@ductinm) of VinSOC"
+}

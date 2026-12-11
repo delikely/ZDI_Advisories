@@ -1,0 +1,15 @@
+{
+    "date": "December 10th, 2026",
+    "title": "(Pwn2Own) Philips Hue Bridge Pro 050_load_container_image Unchecked Return Value Remote Code Execution Vulnerability",
+    "ID_1": "ZDI-26-1261",
+    "ID_2": "ZDI-CAN-35876",
+    "cveId": "CVE-2026-149729",
+    "baseScore": "3.9",
+    "vectorString": "AV:A/AC:H/PR:H/UI:N/S:U/C:L/I:L/A:L",
+    "vendors": "Philips",
+    "products": "Hue Bridge Pro",
+    "description": "This vulnerability allows network-adjacent attackers to execute arbitrary code on affected installations of Philips Hue Bridge Pro. Although authentication is required to exploit this vulnerability, the existing authentication mechanism can be bypassed.\nThe specific flaw exists within the 050_load_container_image boot script. The issue results from the lack of proper handling of error conditions. An attacker can leverage this in conjunction with other vulnerabilities to execute code in the context of root within the application container.",
+    "addtionnal_details": "Fixed in version 6.6.2071632000https://www.philips-hue.com/en-us/support/release-notes/bridge-pro",
+    "timeline": "2026-11-06 - Vulnerability reported to vendor\n2026-12-10 - Coordinated public release of advisory\n2026-12-10  - Advisory Updated",
+    "credit": "Vũ Chí Thành (@vcth4nh) and Huỳnh Đức Tin (@ductinm) of VinSOC"
+}

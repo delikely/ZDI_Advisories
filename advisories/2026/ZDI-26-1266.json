@@ -1,0 +1,15 @@
+{
+    "date": "December 10th, 2026",
+    "title": "MariaDB CONNECT Storage Engine Stack-based Buffer Overflow Remote Code Execution Vulnerability",
+    "ID_1": "ZDI-26-1266",
+    "ID_2": "ZDI-CAN-30672",
+    "cveId": "CVE-2026-149741",
+    "baseScore": "7.5",
+    "vectorString": "AV:N/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H",
+    "vendors": "MariaDB",
+    "products": "MariaDB",
+    "description": "This vulnerability allows remote attackers to execute arbitrary code on affected installations of MariaDB. Authentication is required to exploit this vulnerability.\nThe specific flaw exists within the processing of SQL queries. The issue results from the lack of proper validation of the length of user-supplied data prior to copying it to a fixed-length stack-based buffer. An attacker can leverage this vulnerability to execute code in the context of the service account.",
+    "addtionnal_details": "MariaDB has issued an update to correct this vulnerability. More details can be found at:\nhttps://github.com/MariaDB/server/commit/0c8cfc362063b8cff16001e6e77b5ed06c16f4dd",
+    "timeline": "2026-07-16 - Vulnerability reported to vendor\n2026-12-10 - Coordinated public release of advisory\n2026-12-10  - Advisory Updated",
+    "credit": "Anonymous"
+}
